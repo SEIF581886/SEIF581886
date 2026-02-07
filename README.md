@@ -12,8 +12,6 @@
   
 - 📫 Social links
 <p>
-<a href="https://www.facebook.com/seif.el.din.ganwy"><img
-    src="https://img.shields.io/badge/-Facebook-3b5998?style=flat&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://eg.linkedin.com/in/seif-el-din-ganwy-b04310310"><img
     src="https://img.shields.io/badge/-Linkedin-0072b1?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/seifganwy?igsh=dm04ZWt6c281N3Ru"><img
