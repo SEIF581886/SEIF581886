@@ -7,7 +7,9 @@
   I'm currently training in the data analysis department within a healthcare project.
 </p>
 
-- 👨‍💻 I'm inteern healthcare.gammal.tech 
+- 👨‍💻 I'm an intern at healthcare.gammal.tech
+
+
 
   
 - 📫 Social links
